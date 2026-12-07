@@ -35,9 +35,10 @@ If you find this work useful in your research, please cite our paper:
   pages     = {315--324},
   isbn      = {978-3-032-38079-1}
 }
+```
 ---
 
-## Overview
+### Overview
 
 Medical Vision-Language Models (VLMs) have demonstrated remarkable capabilities in medical image understanding and reasoning. However, their predictions often lack visual faithfulness, leading to unreliable explanations and hallucinated reasoning.
 
@@ -60,32 +61,6 @@ Medical Vision-Language Models (VLMs) have demonstrated remarkable capabilities 
 - ✅ Reduces visual hallucinations
 - ✅ Improves visual faithfulness and reasoning consistency
 - ✅ Applicable to existing medical Vision-Language Models
-
----
-
-## Citation
-
-If you find this repository useful in your research, please consider citing our paper.
-
-### BibTeX
-
-```bibtex
-@inproceedings{sajid2026i2med,
-  title={I$^2$-Med: Interpretable Medical Inference through Visual-Guided Dynamic Logits Calibration},
-  author={M. Sajid and Shreeyut Maheshwari and Akshat Mishra and Ritik Mishra and M. Tanveer},
-  booktitle={Medical Image Computing and Computer Assisted Intervention (MICCAI)},
-  year={2026},
-  publisher={Springer}
-}
-```
-
-### Plain Text Reference
-
-```
-M. Sajid, Shreeyut Maheshwari, Akshat Mishra, Ritik Mishra, and M. Tanveer.
-I²-Med: Interpretable Medical Inference through Visual-Guided Dynamic Logits Calibration.
-In Proceedings of the 29th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), Springer, 2026.
-```
 
 ---
 
