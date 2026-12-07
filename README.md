@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**MICCAI 2026 (Accepted)**
+**MICCAI 2026**
 
 M. Sajid, Shreeyut Maheshwari, Akshat Mishra, Ritik Mishra, M. Tanveer
 
@@ -11,29 +11,29 @@ M. Sajid, Shreeyut Maheshwari, Akshat Mishra, Ritik Mishra, M. Tanveer
 </div>
 
 ---
+## 📚 Citation
 
-## 📢 News
+If you find this work useful in your research, please cite our paper:
 
-- **[2026.06]** Source code is publicly released.
-- **[2026.06]** 🎉 **I²-Med** has been accepted at **MICCAI 2026**.
+> Sajid, M., Maheshwari, S., Mishra, A., Mishra, R., and Tanveer, M. (2027).
+> **I²-Med: Interpretable Medical Inference Through Visual-Guided Dynamic Logits Calibration.**
+> In *Medical Image Computing and Computer Assisted Intervention – MICCAI 2026*, pp. 315–324. Springer Nature Switzerland.
 
----
+### BibTeX
 
-## BibTeX
-
+```bibtex
 @InProceedings{10.1007/978-3-032-38079-1_30,
   author    = {Sajid, M. and Maheshwari, Shreeyut and
                Mishra, Akshat and Mishra, Ritik and Tanveer, M.},
-  title     = {I$^2$-Med: Interpretable Medical Inference
-               Through Visual-Guided Dynamic Logits Calibration},
+  title     = {I$^2$-Med: Interpretable Medical Inference Through
+               Visual-Guided Dynamic Logits Calibration},
   booktitle = {Medical Image Computing and Computer Assisted
                Intervention -- MICCAI 2026},
   year      = {2027},
   publisher = {Springer Nature Switzerland},
   address   = {Cham},
   pages     = {315--324},
-  isbn      = {978-3-032-38079-1},
-  doi       = {10.1007/978-3-032-38079-1_30}
+  isbn      = {978-3-032-38079-1}
 }
 ---
 
